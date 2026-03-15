@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 聊天气泡图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24C36.3,24 22,36.1 22,51c0,5.3 1.8,10.2 4.8,14.3L22,78l14.2,-3.6C40.1,76.1 46.8,77.5 54,77.5c17.7,0 32,-12.1 32,-27S71.7,24 54,24zM42,56c-2.8,0 -5,-2.2 -5,-5s2.2,-5 5,-5 5,2.2 5,5 -2.2,5 -5,5zM54,56c-2.8,0 -5,-2.2 -5,-5s2.2,-5 5,-5 5,2.2 5,5 -2.2,5 -5,5zM66,56c-2.8,0 -5,-2.2 -5,-5s2.2,-5 5,-5 5,2.2 5,5 -2.2,5 -5,5z"/>
+</vector>
